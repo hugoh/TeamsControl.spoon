@@ -68,7 +68,7 @@ jobs:
       pages: write
       id-token: write
       attestations: write
-    uses: hugoh/spoon-tools/.github/workflows/spoon-release.yml@94048cd2b53f0b79a0b2c8b271e068aa370626f2 # v2.4.2
+    uses: hugoh/spoon-tools/.github/workflows/spoon-release.yml@f97c07638ac578afc075afba79ce7b1753aa9dc5 # v2.4.3
     with:
       spoon_name: TeamsControl
       tag: ${{ inputs.tag }}
